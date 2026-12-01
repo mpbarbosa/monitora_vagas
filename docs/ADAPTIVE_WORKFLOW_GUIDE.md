@@ -89,7 +89,7 @@ optimization:
 
 ### Recommended: Full Optimization (Production)
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 
 # Run with all optimizations enabled
 /path/to/ai_workflow/src/workflow/execute_tests_docs_workflow.sh \

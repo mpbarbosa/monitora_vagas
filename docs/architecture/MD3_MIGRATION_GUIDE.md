@@ -29,7 +29,7 @@ Keep the original version running and test the MD3 version separately:
 
 ```bash
 # Start the server (if not already running)
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 npm start
 ```
 
@@ -42,7 +42,7 @@ Then access:
 Once you're satisfied with the MD3 version:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 
 # Backup is already created: index-original-backup.html
 # Replace the original with MD3 version
@@ -54,7 +54,7 @@ cp index-md3.html index.html
 To revert to the original version:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 cp index-original-backup.html index.html
 ```
 
@@ -355,7 +355,7 @@ md-filled-button {
 ### Rollback Plan
 If critical issues are found:
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 cp index-original-backup.html index.html
 ```
 

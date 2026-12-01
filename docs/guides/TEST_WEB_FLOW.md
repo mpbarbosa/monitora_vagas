@@ -6,7 +6,7 @@
 
 ```bash
 # Start local server
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 python3 -m http.server 8000
 
 # Open in browser

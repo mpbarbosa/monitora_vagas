@@ -25,7 +25,7 @@ http://localhost:8888/index-md3.html
 ### 1. Start the Server
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 npm start
 ```
 

@@ -71,7 +71,7 @@ case $choice in
             echo "⚠️  Warning: Server not detected on port 8080"
             echo "   Starting server first..."
             echo ""
-            cd "$(dirname "$0")/public"
+            cd "$(dirname "$0")/src"
             python3 -m http.server 8080 > /dev/null 2>&1 &
             SERVER_PID=$!
             sleep 2
@@ -114,7 +114,7 @@ case $choice in
             echo "Server is already running on port 8080"
         else
             echo "Starting web server..."
-            cd "$(dirname "$0")/public"
+            cd "$(dirname "$0")/src"
             echo ""
             echo "Server will start on: http://localhost:8080"
             echo "Press Ctrl+C to stop"
@@ -131,7 +131,7 @@ case $choice in
         # Start server if needed
         if [ "$SERVER_RUNNING" = false ]; then
             echo "Starting web server..."
-            cd "$(dirname "$0")/public"
+            cd "$(dirname "$0")/src"
             python3 -m http.server 8080 > /dev/null 2>&1 &
             SERVER_PID=$!
             sleep 2

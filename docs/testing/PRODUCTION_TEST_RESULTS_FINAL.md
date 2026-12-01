@@ -23,7 +23,7 @@
 | UC-002-01 | Guest filter controls | ✅ PASS | guest-filter-card found |
 | UC-002-02 | Booking rules toggle | ✅ PASS | apply-booking-rules found |
 | UC-004-01 | Result container | ✅ PASS | results-container found |
-| UC-005-01 | Bootstrap CSS | ✅ PASS | Bootstrap 5.3.3 loaded |
+| UC-005-01 | Bootstrap CSS | ✅ PASS | Bootstrap 5.3.8 loaded |
 | UC-005-02 | Application JavaScript | ✅ PASS | Module scripts loaded |
 
 **Results:**

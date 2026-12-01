@@ -89,7 +89,7 @@ npx eslint src/js/hotelSearch.js
 
 ## Dependencies
 
-- **Bootstrap 5.3.3** (existing)
+- **Bootstrap 5.3.8** (existing)
 - **Bootstrap Icons 1.11.3** (newly added)
 - **Logger service** (existing)
 

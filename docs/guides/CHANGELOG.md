@@ -2,6 +2,11 @@
 
 All notable changes to the Trade Union Hotel Search Platform are documented in this file.
 
+**Current API Version**: v1.4.1 (busca_vagas API, released 2025-12-14)  
+**Note**: Historical entries below reference older API versions (v1.2.1, v1.3.0, etc.) for context.
+
+---
+
 ## [2024-12-02] - Response Data Structure Update
 
 ### Changed

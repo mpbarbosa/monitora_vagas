@@ -83,12 +83,12 @@ find . -name "*.sh" -type f -exec chmod +x {} \;
 
 **Wrong Path:**
 ```bash
-# Use absolute path
-/home/user/project/script.sh
-
-# Or navigate to directory first
-cd /home/user/project
+# Navigate to project directory
+cd /path/to/monitora_vagas
 ./script.sh
+
+# Or use relative path
+./scripts/script.sh
 ```
 
 **Missing Shebang:**

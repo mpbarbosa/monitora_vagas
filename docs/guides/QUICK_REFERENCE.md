@@ -8,7 +8,7 @@
 ## ⚡ Quick Test (30 seconds)
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 bash test_api_integration.sh
 ```
 

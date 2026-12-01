@@ -173,7 +173,7 @@ http://localhost:8888/index-md3.html
 After testing, to make MD3 the default:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 cp index-md3.html index.html
 ```
 
@@ -182,7 +182,7 @@ cp index-md3.html index.html
 If you need to revert:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 cp index-original-backup.html index.html
 ```
 

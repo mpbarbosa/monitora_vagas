@@ -1,6 +1,6 @@
 {
   "name": "hoteis-sindicais",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Modern ES6 web application for trade union hotel search with centralized logging and state management",
   "main": "src/main.js",
   "type": "module",
@@ -9,8 +9,8 @@
     "npm": ">=10.0.0"
   },
   "scripts": {
-    "dev": "python3 -m http.server 8080",
-    "start": "python3 -m http.server 8080",
+    "dev": "cd src && python3 -m http.server 8080",
+    "start": "cd src && python3 -m http.server 8080",
     "build": "echo 'Build step - copy files if needed'",
     "test": "python3 tests/simple_ui_test.py",
     "test:api": "node --experimental-vm-modules node_modules/jest/bin/jest.js tests/apiClient.test.js",
@@ -40,7 +40,7 @@
     "test:browser:all": "npm run test:browser:selenium && npm run test:browser:playwright",
     "test:browser:selenium:prod": "TEST_BASE_URL=https://www.mpbarbosa.com/vagas/ npm run test:browser:selenium",
     "test:production": "./run-production-tests.sh",
-    "test:production:full": "TEST_BASE_URL=https://www.mpbarbosa.com/submodules/monitora_vagas/public/ ./run-production-tests.sh",
+    "test:production:full": "TEST_BASE_URL=https://www.mpbarbosa.com/submodules/monitora_vagas/src/ ./run-production-tests.sh",
     "lint": "eslint 'src/**/*.js'",
     "lint:fix": "eslint 'src/**/*.js' --fix",
     "lint:md": "markdownlint '**/*.md' --ignore node_modules --ignore legacy",

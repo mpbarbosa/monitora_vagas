@@ -4,7 +4,7 @@
 
 ### Run All Tests
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 python3 tests/run_updated_tests.py
 ```
 

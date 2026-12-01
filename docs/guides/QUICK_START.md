@@ -11,7 +11,7 @@
 Test the API integration in 30 seconds:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 bash test_api_integration.sh
 ```
 
@@ -166,7 +166,7 @@ cat api_test_response.json
 
 ## 📞 Support
 
-- **API Documentation:** `/home/mpb/Documents/GitHub/busca_vagas/docs/DATA_FLOW_DOCUMENTATION.md`
+- **API Documentation:** `/path/to/busca_vagas/docs/DATA_FLOW_DOCUMENTATION.md`
 - **Test Results:** `api_test_response.json`
 - **Integration Details:** `API_INTEGRATION_UPDATE.md`
 

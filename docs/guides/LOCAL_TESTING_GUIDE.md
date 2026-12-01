@@ -9,7 +9,7 @@
 
 ### Step 1: Start Mock API Server
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 node mock-api-server.js
 ```
 
@@ -24,7 +24,7 @@ Expected output:
 
 ### Step 2: Open Application (New Terminal)
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 python3 -m http.server 8080
 ```
 
@@ -112,7 +112,7 @@ Areado: FURNAS STANDARD (até 2 pessoas)09/12 - 11/12 (2 dias livres) - 2 Quarto
 
 ### Terminal 1: Mock API
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 node mock-api-server.js
 
 # Keep running...
@@ -120,7 +120,7 @@ node mock-api-server.js
 
 ### Terminal 2: Web Application
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/src
+cd /path/to/monitora_vagas/src
 python3 -m http.server 8080
 
 # Keep running...
@@ -128,7 +128,7 @@ python3 -m http.server 8080
 
 ### Terminal 3: Run Tests
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 
 # Test mock API directly
 curl http://localhost:3001/api/health

@@ -271,7 +271,7 @@ console.log('📝 Input parameters:', {
 ### Test Execution
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 python3 tests/test_booking_rules_toggle.py
 ```
 

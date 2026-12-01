@@ -3,8 +3,8 @@
 ## Hotel Vacancy Search Application
 
 **Document Version:** 1.5 *(Tracks requirement changes independently of app version)*  
-**Application Version:** 2.2.0  
-**Date:** 2024-12-22  
+**Application Version:** 2.3.0  
+**Date:** 2024-12-27  
 **Author:** Monitora Vagas Development Team  
 **Application:** index.html - Hotel Vacancy Search Interface
 
@@ -1472,7 +1472,7 @@ The system shall provide functional date picker controls for date selection.
 ### FR-014: Booking Rules Toggle
 
 **Priority:** Medium  
-**Status:** Planned
+**Status:** ✅ Implemented (v2.2.0, 2024-12-22)
 
 #### FR-014 Description
 
@@ -1662,15 +1662,23 @@ const searchParams = {
 
 #### FR-014 Test Coverage
 
-Planned tests:
-- `test_booking_rules_toggle_exists`
-- `test_booking_rules_default_state_enabled`
-- `test_booking_rules_toggle_changes_state`
-- `test_booking_rules_parameter_included_in_request`
-- `test_booking_rules_enabled_api_call`
-- `test_booking_rules_disabled_api_call`
-- `test_booking_rules_accessibility`
-- `test_booking_rules_keyboard_navigation`
+✅ **Implemented Tests:**
+- `test_booking_rules_toggle_exists` ✅
+- `test_booking_rules_default_state_enabled` ✅
+- `test_booking_rules_toggle_changes_state` ✅
+- `test_booking_rules_parameter_included_in_request` ✅
+- `test_booking_rules_enabled_api_call` ✅
+- `test_booking_rules_disabled_api_call` ✅
+- `test_booking_rules_accessibility` ✅
+- `test_booking_rules_keyboard_navigation` ✅
+
+**Test Location:** `tests/use_cases/test_booking_rules.py`  
+**Test Status:** All tests passing ✅
+
+**Implementation Files:**
+- `src/index.html` - UI toggle checkbox
+- `src/js/hotelSearch.js` - Parameter handling
+- `docs/features/FR-014-IMPLEMENTATION-SUMMARY.md` - Complete implementation details
 
 #### FR-014 Dependencies
 

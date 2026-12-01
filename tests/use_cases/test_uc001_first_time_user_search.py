@@ -58,7 +58,7 @@ class UC001FirstTimeUserSearch(unittest.TestCase):
         
         # Determine base URL from environment or use default
         import os
-        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/public/index.html')
+        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/src/index.html')
         
         print(f"\n{Fore.CYAN}{'='*70}")
         print(f"{Fore.CYAN}UC-001: First-Time User Hotel Search Test Suite")

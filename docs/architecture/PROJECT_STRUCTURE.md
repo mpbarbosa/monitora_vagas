@@ -4,8 +4,8 @@
 
 This document describes the current folder structure of the Trade Union Hotel Search Platform (Monitor de Vagas AFPESP). The structure follows modern web development best practices as outlined in `.github/FOLDER_STRUCTURE_GUIDE.md`.
 
-**Last Updated:** December 16, 2025  
-**Project Version:** 2.0.0
+**Last Updated:** December 27, 2025  
+**Project Version:** 2.3.0
 
 ---
 
@@ -13,14 +13,14 @@ This document describes the current folder structure of the Trade Union Hotel Se
 
 ```plaintext
 monitora_vagas/
-├── public/                      # Static assets (NOT processed by build tools)
-│   ├── archived-versions/      # Archived HTML versions
+├── src/                        # All application files (unified structure)
+│   ├── index.html             # Main HTML entry point
+│   ├── sw.js                  # Service Worker
+│   ├── favicon.ico            # Site favicon
+│   │
 │   ├── vendor/                 # Third-party libraries (jQuery, Bootstrap, etc.)
-│   ├── favicon.ico             # Site favicon
-│   ├── index.html             # Main HTML file
-│   └── sw.js                  # Service Worker
-│
-├── src/                        # Source code (processed by build tools)
+│   ├── archived-versions/      # Archived HTML versions
+│   │
 │   ├── assets/                 # Dynamic assets
 │   │   ├── fonts/             # Web fonts (ready for use)
 │   │   ├── icons/             # SVG icons

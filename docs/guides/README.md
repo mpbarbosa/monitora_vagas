@@ -133,7 +133,7 @@ bash run_ui_tests.sh
 
 ### API Integration
 
-The application integrates with the [busca_vagas API](https://github.com/mpbarbosa/busca_vagas) v1.2.1 for real-time vacancy data:
+The application integrates with the [busca_vagas API](https://github.com/mpbarbosa/busca_vagas) v1.4.1 for real-time vacancy data:
 
 **QuickSearch Component (Direct Integration):**
 - **GET /api/vagas/search** - Search vacancies for specific dates
@@ -143,7 +143,7 @@ The application integrates with the [busca_vagas API](https://github.com/mpbarbo
 **Index.html (via apiClient):**
 - **GET /api/vagas/hoteis/scrape** - Scrape current hotels from AFPESP
 
-**API Response Handling (v1.2.1):**
+**API Response Handling (v1.4.1):**
 - Robust transformation layer for API responses
 - Support for nested result structures
 - Backward compatibility with legacy response formats

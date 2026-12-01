@@ -5,7 +5,7 @@
 **Project Name**: Monitora Vagas  
 **Type**: Client-side SPA (Single Page Application)  
 **Version**: 2.2.0  
-**Tech Stack**: JavaScript (ES6+), Bootstrap 5.3.3, Python (testing)
+**Tech Stack**: JavaScript (ES6+), Bootstrap 5.3.8, Python (testing)
 
 ## Architecture Patterns
 
@@ -44,7 +44,7 @@
 
 ### CSS
 - Mobile-first responsive design
-- Bootstrap 5.3.3 utilities preferred over custom CSS
+- Bootstrap 5.3.8 utilities preferred over custom CSS
 - Custom CSS in modular files under `src/styles/`
 - See: `.github/MOBILE_FIRST_GUIDE.md` (if exists)
 
@@ -58,6 +58,10 @@
 
 ```
 src/
+├── index.html       # Main HTML file
+├── vendor/          # Third-party libraries (Bootstrap, jQuery)
+├── favicon.ico      # Favicon
+├── sw.js            # Service worker
 ├── config/          # Configuration and constants
 │   ├── constants.js # All magic numbers, timeouts, limits
 │   └── environment.js # Environment detection
@@ -76,12 +80,11 @@ src/
 │   ├── components/ # Component-specific styles
 │   ├── global/     # Global styles
 │   └── pages/      # Page-specific styles
+├── assets/          # Static assets
+│   ├── icons/      # SVG icons
+│   └── fonts/      # Web fonts
 ├── components/      # Future React components
 └── utils/           # Utility functions
-
-public/
-├── index.html       # Main HTML file
-└── vendor/          # Third-party libraries (Bootstrap, jQuery)
 
 docs/
 ├── api/             # API documentation

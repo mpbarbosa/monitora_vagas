@@ -222,7 +222,7 @@ public/
 ### Start Web Server
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 python3 -m http.server 8080
 ```
 

@@ -48,7 +48,7 @@ class UC002AdvancedSearchFilters(unittest.TestCase):
         cls.wait = WebDriverWait(cls.driver, 30)
         
         import os
-        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/public/index.html')
+        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/src/index.html')
         
         print(f"\n{Fore.CYAN}{'='*70}")
         print(f"{Fore.CYAN}UC-002: Advanced Search with Filters Test Suite")

@@ -21,6 +21,309 @@ structure:
   docs_dirs:
     - docs
 
+# ============================================================================
+# AI PERSONAS
+# ============================================================================
+# Personas selected for this project (Client-side SPA, Vanilla JS, job
+# monitoring application, Bootstrap + ibira.js).
+#
+# ENABLED — matched to this project's stack and characteristics:
+#   ux_analyst              — Bootstrap SPA UX design and component review; step_15
+#   accessibility_expert    — WCAG 2.1 AA/AAA on Bootstrap 5 components; step_22
+#   test_engineer           — jest + jsdom + selenium E2E; steps 06-08
+#   code_quality_analyst    — ESLint, JavaScript code quality; step_10
+#   documentation_expert    — project docs and coverage docs; steps 01, 02, 02_5
+#   technical_writer        — markdown quality; step_13
+#   git_specialist          — conventional commits, git finalization; step_12
+#   devops_engineer         — npm scripts, coverage:collect, security:audit; steps 03, 04
+#   dependency_analyst      — npm dependency audit; step_09
+#   security_expert         — security:audit script; step_04
+#   async_performance_engineer — ibira.js API fetch patterns; step_23
+#
+# DISABLED — not applicable:
+#   typescript_reviewer     — JavaScript only, no TypeScript
+#   aws_serverless_engineer — client-side SPA, no AWS
+#   api_designer            — consuming ibira.js API, not designing one
+#   prompt_engineer         — not an AI/prompt project
+#   architecture_reviewer   — simple SPA; no system design concerns
+#   performance_engineer    — covered by async_performance_engineer
+
+ai_personas:
+  enabled:
+    - ux_analyst
+    - accessibility_expert
+    - test_engineer
+    - code_quality_analyst
+    - documentation_expert
+    - technical_writer
+    - git_specialist
+    - devops_engineer
+    - dependency_analyst
+    - security_expert
+    - async_performance_engineer
+  disabled:
+    - typescript_reviewer
+    - aws_serverless_engineer
+    - api_designer
+    - prompt_engineer
+    - architecture_reviewer
+    - performance_engineer
+
+workflow:
+  settings:
+    auto_mode: false
+    parallel_execution: true
+    smart_execution: true
+    ml_optimize: false
+    multi_stage: false
+    auto_commit: false
+
+  # Legacy stage shortcuts (kept for backwards compatibility)
+  stages:
+    quick:
+      enabled: true
+      steps: [step_00, step_01, step_02]
+    medium:
+      enabled: true
+      steps: [step_00, step_01, step_02, step_03, step_04, step_05]
+    full:
+      enabled: true
+      steps: [step_00, step_0b, step_01, step_02, step_02_5, step_03, step_04, step_05, step_06, step_07, step_08, step_09, step_10, step_13, step_15, step_22, step_23, step_11, step_16, step_17, step_0f, step_12]
+
+  steps:
+
+    # PRE-PROCESSING
+    - id: step_00
+      name: "Pre-Analysis"
+      file: "step_00.js"
+      description: "Analyze Client SPA structure, detect changes to Bootstrap components, ibira.js API calls, and job monitoring logic"
+      phase: 1
+      enabled: true
+      can_parallelize: false
+      dependencies: []
+      ai_persona: ux_analyst
+
+    # BOOTSTRAP DOCUMENTATION
+    - id: step_0b
+      name: "Bootstrap Documentation"
+      file: "step_0b.js"
+      description: "Generate initial documentation for undocumented components and modules"
+      phase: 1
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_00]
+      ai_persona: technical_writer
+
+    # DOCUMENTATION & ANALYSIS
+    - id: step_01
+      name: "Documentation Updates"
+      file: "step_01.js"
+      description: "Review and update README, component docs, and inline JSDoc for changed modules"
+      phase: 1
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_00]
+      ai_persona: documentation_expert
+
+    - id: step_02
+      name: "Consistency Analysis"
+      file: "step_02.js"
+      description: "Check cross-reference consistency between docs, Bootstrap components, and ibira.js integration"
+      phase: 1
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_01]
+      ai_persona: documentation_expert
+
+    - id: step_02_5
+      name: "Documentation Optimization"
+      file: "step_02_5.js"
+      description: "Optimize and consolidate documentation structure"
+      phase: 1
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_02]
+      ai_persona: technical_writer
+
+    - id: step_03
+      name: "Script References"
+      file: "step_03.js"
+      description: "Validate npm scripts including lint:md, security:audit, and coverage:collect references"
+      phase: 1
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_02]
+      ai_persona: devops_engineer
+
+    # STRUCTURE & CONFIG VALIDATION
+    - id: step_04
+      name: "Config Validation"
+      file: "step_04.js"
+      description: "Validate package.json, jest config, .markdownlintrc, and security:audit configuration"
+      phase: 1
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_00]
+      ai_persona: security_expert
+
+    - id: step_05
+      name: "Directory Structure"
+      file: "step_05.js"
+      description: "Validate src/, tests/, __tests__/ structure and Bootstrap component organization"
+      phase: 1
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_04]
+      ai_persona: ux_analyst
+
+    # TESTING PHASE
+    - id: step_06
+      name: "Test Review"
+      file: "step_06.js"
+      description: "Review jest + jsdom unit test and selenium E2E coverage for job monitoring components"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_05]
+      ai_persona: test_engineer
+
+    - id: step_07
+      name: "Test Generation"
+      file: "step_07.js"
+      description: "Generate missing unit tests for Bootstrap components and ibira.js API interaction"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_06]
+      ai_persona: test_engineer
+
+    - id: step_08
+      name: "Test Execution"
+      file: "step_08.js"
+      description: "Execute jest test suite and validate 80% coverage threshold"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_07]
+      ai_persona: test_engineer
+
+    # QUALITY PHASE
+    - id: step_09
+      name: "Dependency Analysis"
+      file: "step_09.js"
+      description: "Audit npm dependencies including Bootstrap, ibira.js, and selenium E2E deps"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_08]
+      ai_persona: dependency_analyst
+
+    - id: step_10
+      name: "Code Quality"
+      file: "step_10.js"
+      description: "Run ESLint and review JavaScript code quality for SPA components"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_09]
+      ai_persona: code_quality_analyst
+
+    # SPECIALIZED ANALYSIS
+    - id: step_13
+      name: "Markdown Lint"
+      file: "step_13.js"
+      description: "Lint and fix markdown documentation files"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_10]
+      ai_persona: technical_writer
+
+    - id: step_15
+      name: "UX Analysis"
+      file: "step_15.js"
+      description: "UX analysis: Bootstrap 5 layout, job listing card design, search form usability, and responsive layout review"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_10]
+      ai_persona: ux_analyst
+
+    - id: step_22
+      name: "Accessibility Review"
+      file: "step_22.js"
+      description: "WCAG 2.1 AA/AAA review: Bootstrap 5 component accessibility, semantic HTML, ARIA on job listing cards, keyboard navigation for job search form, screen reader compatibility with dynamic job results"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_13]
+      ai_persona: accessibility_expert
+
+    - id: step_23
+      name: "Performance Review"
+      file: "step_23.js"
+      description: "Performance review: ibira.js API fetch patterns, job list rendering with large datasets, Bootstrap CSS bundle impact, coverage:dashboard script performance"
+      phase: 2
+      enabled: true
+      can_parallelize: true
+      dependencies: [step_13]
+      ai_persona: async_performance_engineer
+
+    # CONTEXT ANALYSIS
+    - id: step_11
+      name: "Context Analysis"
+      file: "step_11.js"
+      description: "Analyze SPA context, component relationships, and ibira.js API integration patterns"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_10]
+      ai_persona: ux_analyst
+
+    # FINALIZATION
+    - id: step_16
+      name: "Version Update"
+      file: "step_16.js"
+      description: "Update version in package.json and CHANGELOG.md"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_11]
+      ai_persona: devops_engineer
+
+    - id: step_17
+      name: "Workflow Summary"
+      file: "step_17.js"
+      description: "Generate workflow execution summary and metrics report"
+      phase: 2
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_16]
+      ai_persona: technical_writer
+
+    # GIT FINALIZATION
+    - id: step_0f
+      name: "Commit Artifacts"
+      file: "step_0f.js"
+      description: "Commit workflow artifacts, docs, and generated files"
+      phase: 3
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_17]
+      ai_persona: git_specialist
+
+    # Git Finalization MUST BE LAST
+    - id: step_12
+      name: "Git Finalization"
+      file: "step_12.js"
+      description: "Stage, commit, and push with conventional commit message"
+      phase: 3
+      enabled: true
+      can_parallelize: false
+      dependencies: [step_0f]
+      ai_persona: git_specialist
+
+
 # Adaptive Workflow Optimization (v2.3.1+)
 adaptive_steps:
   # Skip conditions for smart execution

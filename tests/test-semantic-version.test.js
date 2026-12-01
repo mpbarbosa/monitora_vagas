@@ -44,7 +44,7 @@ function extractVersionFromHTML(html) {
 
 beforeAll(() => {
     // Load HTML file
-    const htmlPath = join(projectRoot, 'public', 'index.html');
+    const htmlPath = join(projectRoot, 'src', 'index.html');
     htmlContent = readFileSync(htmlPath, 'utf-8');
     
     // Load CSS file

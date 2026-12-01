@@ -34,7 +34,7 @@ This guide documents a Unicode emoji corruption issue encountered in the `src/sy
 
 ### Specific Case Study
 
-**Location**: `/home/mpb/Documents/GitHub/scripts/src/system_update.sh`, line 693
+**Location**: `/path/to/scripts/src/system_update.sh`, line 693
 **Corrupted Code**:
 
 ```bash

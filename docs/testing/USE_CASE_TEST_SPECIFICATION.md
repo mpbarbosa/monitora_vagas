@@ -390,7 +390,7 @@ Application adapts layout appropriately across different screen sizes and device
 #### UC-006 Expected Results
 
 - Responsive design adapts seamlessly to all screen sizes
-- Bootstrap 5.3.3 grid system works correctly
+- Bootstrap 5.3.8 grid system works correctly
 - No horizontal scrolling on mobile devices
 - Touch targets ≥44x44 pixels
 

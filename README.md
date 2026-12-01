@@ -2,10 +2,10 @@
 
 > Modern hotel vacancy monitoring web application with real-time API integration
 
-**Version**: 2.2.0  
-**Last Updated**: 2024-12-22  
+**Version**: 2.3.0  
+**Last Updated**: 2024-12-27  
 **Status**: ✅ Production Ready (Enhanced)  
-**Framework**: Bootstrap 5.3.3 + Custom CSS
+**Framework**: Bootstrap 5.3.8 + Custom CSS
 
 ---
 
@@ -30,7 +30,7 @@ Monitora Vagas is a responsive web application that helps users search for hotel
 
 ### Key Highlights
 
-✅ **Bootstrap 5.3.3** - Latest Bootstrap framework integrated  
+✅ **Bootstrap 5.3.8** - Latest Bootstrap framework integrated  
 ✅ **Real-time Hotel Data** - Dynamic dropdown populated from live API  
 ✅ **Responsive Design** - Mobile, tablet, and desktop optimized  
 ✅ **API Integration** - Full integration with Busca Vagas API v1.4.1  
@@ -60,7 +60,7 @@ Monitora Vagas is a responsive web application that helps users search for hotel
 
 ### Technical Features
 
-- **Bootstrap 5.3.3** - Modern UI framework with responsive utilities
+- **Bootstrap 5.3.8** - Modern UI framework with responsive utilities
 - **ES6 Modules** - Modern JavaScript architecture with clean imports/exports
 - **ibira.js Integration** - Advanced API fetching with CDN + local fallback, automatic retries, and intelligent caching
 - **Centralized Logger** - Environment-aware logging (production: ERROR only, dev: full DEBUG)
@@ -79,24 +79,9 @@ Monitora Vagas is a responsive web application that helps users search for hotel
 
 #### CSS Symlink Fix (`fix-css-symlink.sh`)
 
-**Purpose:** Resolves CSS loading issues when using `file://` URLs by replacing symbolic links with actual CSS files.
+**Purpose:** [DEPRECATED - No longer needed after folder merge]
 
-**Problem:** The `public/css` directory is a symbolic link to `src/styles/`, which doesn't work with `file://` protocol in browsers.
-
-**Solution:** Replaces the symlink with actual CSS files, enabling local file browsing without a web server.
-
-**Usage:**
-```bash
-# Run the script (interactive)
-./fix-css-symlink.sh
-
-# The script will:
-# 1. Show current symlink setup
-# 2. Ask for confirmation
-# 3. Remove symlink and create real directory
-# 4. Copy CSS files from src/styles to public/css
-# 5. Display file structure and sizes
-```
+**Note:** After merging public/ into src/, CSS files are now co-located with source files and no symlinks are needed.
 
 **When to Use:**
 - Opening `index.html` directly in browser (`file://` URL)
@@ -118,7 +103,7 @@ cd public && php -S localhost:8080
 **To Keep Files in Sync:**
 ```bash
 # Sync src/styles to public/css
-rsync -av --delete src/styles/ public/css/
+# [DEPRECATED] rsync no longer needed - files unified in src/
 ```
 
 #### Dependency Updates (`scripts/update-dependencies.sh`)
@@ -163,7 +148,7 @@ rsync -av --delete src/styles/ public/css/
 - Safe to run anytime
 
 **Phase 1 - Safe Updates:**
-- Bootstrap: `5.3.3` → `5.3.8` (patch update)
+- Bootstrap: `5.3.8` ✅ (already updated)
 - markdownlint-cli: `0.43.0` → `0.47.0` (minor update)
 - No breaking changes
 - Automatic test recommendation
@@ -197,7 +182,7 @@ None required - script uses default npm configuration.
 
 ```
 monitora_vagas/
-├── public/                    # Static assets (not processed)
+├── src/                       # All application files
 │   ├── vendor/                # Third-party libraries
 │   │   ├── jquery/           # jQuery
 │   │   ├── bootstrap-wizard/ # Bootstrap Wizard
@@ -205,12 +190,11 @@ monitora_vagas/
 │   │   ├── select2/          # Select2 dropdown
 │   │   ├── font-awesome-4.7/ # Font Awesome icons
 │   │   └── mdi-font/         # Material Design icons
-│   ├── archived-versions/     # Archived HTML versions
+│   │
 │   ├── index.html            # Main HTML file
 │   ├── sw.js                 # Service worker
-│   └── favicon.ico           # Favicon
-│
-├── src/                       # Source code (processed)
+│   ├── favicon.ico           # Favicon
+│   │
 │   ├── assets/                # Dynamic assets
 │   │   ├── fonts/            # Web fonts
 │   │   ├── icons/            # SVG icons
@@ -448,7 +432,7 @@ npm run test:production
 python3 -c "import selenium; import colorama"
 
 # Test API connectivity
-curl -I https://www.mpbarbosa.com/submodules/monitora_vagas/public/
+curl -I https://www.mpbarbosa.com/submodules/monitora_vagas/src/
 ```
 
 ### Detailed Test Commands
@@ -649,7 +633,7 @@ For detailed testing documentation, see:
 - **[No-Scroll Principle](docs/guides/NO_SCROLL_PRINCIPLE_GUIDE.md)** - Design philosophy
 
 #### 🎨 CSS & Styling
-- **[Bootstrap Integration](docs/styling/BOOTSTRAP_INTEGRATION.md)** - Bootstrap 5.3.3 setup
+- **[Bootstrap Integration](docs/styling/BOOTSTRAP_INTEGRATION.md)** - Bootstrap 5.3.8 setup
 - **[Guest Button States](docs/styling/GUEST_BUTTONS_COMPLETE_GUIDE.md)** - Complete UI guide
 - **[Colorlib Template Application](docs/styling/COLORLIB_TEMPLATE_APPLICATION.md)** - Template integration
 - **[CSS Loading Issue](docs/styling/CSS_LOADING_ISSUE.md)** - CSS troubleshooting
@@ -709,7 +693,7 @@ colorama==0.4.6       # Terminal colors
 ### JavaScript (Runtime)
 
 **Modern Architecture (ES6):**
-- **Bootstrap 5.3.3** - Modern UI framework (no jQuery needed)
+- **Bootstrap 5.3.8** - Modern UI framework (no jQuery needed)
 - **ibira.js** - Advanced API fetching library with CDN + local fallback, automatic retries, and intelligent caching
 
 **Legacy Vendor Plugins (jQuery-based):**

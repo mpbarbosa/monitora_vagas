@@ -19,7 +19,7 @@ BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Production environment configuration
-PRODUCTION_URL="https://www.mpbarbosa.com/submodules/monitora_vagas/public/"
+PRODUCTION_URL="https://www.mpbarbosa.com/submodules/monitora_vagas/src/"
 PRODUCTION_API_URL="https://www.mpbarbosa.com/api/vagas/hoteis/scrape"
 
 # Test results tracking

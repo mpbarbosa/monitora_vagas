@@ -302,7 +302,7 @@ All criteria met:
 - Quick Start: `QUICK_START.md`
 
 **Reference:**
-- API Docs: `/home/mpb/Documents/GitHub/busca_vagas/docs/DATA_FLOW_DOCUMENTATION.md`
+- API Docs: `/path/to/busca_vagas/docs/DATA_FLOW_DOCUMENTATION.md`
 
 ---
 

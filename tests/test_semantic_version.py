@@ -40,7 +40,7 @@ def test_version_in_html_file():
     """Test that version exists in HTML file"""
     print("\n🧪 Test 1: Version exists in HTML file")
     
-    html_path = Path(__file__).parent.parent / "public" / "index.html"
+    html_path = Path(__file__).parent.parent / "src" / "index.html"
     with open(html_path, 'r') as f:
         html_content = f.read()
     
@@ -63,7 +63,7 @@ def test_version_format():
     """Test that version follows semantic versioning format"""
     print("\n🧪 Test 2: Version format validation")
     
-    html_path = Path(__file__).parent.parent / "public" / "index.html"
+    html_path = Path(__file__).parent.parent / "src" / "index.html"
     with open(html_path, 'r') as f:
         html_content = f.read()
     
@@ -82,7 +82,7 @@ def test_version_matches_package_json():
     print("\n🧪 Test 3: Version matches package.json")
     
     # Get version from HTML
-    html_path = Path(__file__).parent.parent / "public" / "index.html"
+    html_path = Path(__file__).parent.parent / "src" / "index.html"
     with open(html_path, 'r') as f:
         html_content = f.read()
     
@@ -103,7 +103,7 @@ def test_version_css_styling():
     """Test that version footer CSS exists"""
     print("\n🧪 Test 4: CSS styling exists")
     
-    css_path = Path(__file__).parent.parent / "public" / "src" / "styles" / "index-page.css"
+    css_path = Path(__file__).parent.parent / "src" / "styles" / "index-page.css"
     with open(css_path, 'r') as f:
         css_content = f.read()
     
@@ -132,7 +132,7 @@ def test_version_display_selenium():
         driver = webdriver.Chrome(options=chrome_options)
         
         # Load the page
-        html_path = Path(__file__).parent.parent / "public" / "index.html"
+        html_path = Path(__file__).parent.parent / "src" / "index.html"
         driver.get(f"file://{html_path.absolute()}")
         
         # Wait for version footer
@@ -171,7 +171,7 @@ def test_version_accessibility():
     """Test version accessibility features"""
     print("\n🧪 Test 6: Version accessibility")
     
-    html_path = Path(__file__).parent.parent / "public" / "index.html"
+    html_path = Path(__file__).parent.parent / "src" / "index.html"
     with open(html_path, 'r') as f:
         html_content = f.read()
     

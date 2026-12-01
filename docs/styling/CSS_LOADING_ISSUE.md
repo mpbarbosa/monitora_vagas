@@ -28,7 +28,7 @@ When you open `public/index.html` directly in a browser:
 Check if you have this issue:
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 ls -la css
 # Output: lrwxrwxrwx ... css -> ../src/styles
 # ↑ The 'l' means it's a symbolic link
@@ -47,7 +47,7 @@ Instead of opening `file://`, run a local web server:
 #### Option A: Python HTTP Server (Simplest)
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 python3 -m http.server 8080
 ```
 
@@ -87,7 +87,7 @@ Then open: **http://localhost:8080**
 #### Option C: PHP Built-in Server
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 php -S localhost:8080
 ```
 
@@ -126,7 +126,7 @@ Replace the symbolic link with actual CSS files:
 #### Automatic Fix Script
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 ./fix-css-symlink.sh
 ```
 
@@ -138,7 +138,7 @@ This script will:
 #### Manual Fix
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 
 # Remove symlink
 rm css
@@ -314,13 +314,13 @@ monitora_vagas/
 
 **If you have Python (most Linux systems):**
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 python3 -m http.server 8080
 ```
 
 **If you prefer copying files:**
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 ./fix-css-symlink.sh
 ```
 
@@ -328,7 +328,7 @@ cd /home/mpb/Documents/GitHub/monitora_vagas
 
 Open browser to:
 - **With server**: http://localhost:8080
-- **Without server**: file:///home/mpb/Documents/GitHub/monitora_vagas/public/index.html
+- **Without server**: file:///path/to/monitora_vagas/public/index.html
 
 You should see:
 - ✅ Styled page with colors
@@ -347,7 +347,7 @@ No errors
 
 **If CSS fails:**
 ```
-Failed to load resource: file:///home/.../css/main.css
+Failed to load resource: file:///path/to/project/css/main.css
 Cross origin requests are only supported for protocol schemes...
 ```
 
@@ -395,7 +395,7 @@ Cross origin requests are only supported for protocol schemes...
 
 #### Check 1: Correct Path
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas/public
+cd /path/to/monitora_vagas/public
 ls -la css/main.css
 # Should show file or symlink
 ```

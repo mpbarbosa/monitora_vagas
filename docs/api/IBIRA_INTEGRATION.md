@@ -1,7 +1,7 @@
 # ibira.js Integration Guide
 
-**Version:** 2.2.0  
-**Last Updated:** 2024-12-22  
+**Version:** 2.3.0  
+**Last Updated:** 2024-12-27  
 **ibira.js Version:** 0.2.1-alpha  
 **Status:** ✅ Production Ready
 

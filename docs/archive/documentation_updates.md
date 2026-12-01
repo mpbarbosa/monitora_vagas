@@ -22,20 +22,20 @@ Now let me check if .github/copilot-instructions.md exists and review the DOCUME
 ✓ Read DOCUMENTATION_UPDATE_RECOMMENDATIONS.md:1-100
    └ 100 lines read
 ✓ Check for copilot-instructions.md file
- $ ls -la /home/mpb/Documents/GitHub/monitora_vagas/.github/ | grep -i copilot
+ $ ls -la /path/to/monitora_vagas/.github/ | grep -i copilot
     └ 1 line...
 Let me check the actual code changes to understand what's been modified:
 ✓ Check changed files in recent commits
- $ cd /home/mpb/Documents/GitHub/monitora_vagas && git diff --name-status HEAD~5 HEAD 2>/dev/null
+ $ cd /path/to/monitora_vagas && git diff --name-status HEAD~5 HEAD 2>/dev/null
   | head -30
     └ 31 lines...
 ✓ Check recent git commits
- $ cd /home/mpb/Documents/GitHub/monitora_vagas && git log --oneline -10 --all
+ $ cd /path/to/monitora_vagas && git log --oneline -10 --all
     └ 12 lines...
 stop_bash
     └ 1 line...
 ✓ Check actual src directory structure
- $ cd /home/mpb/Documents/GitHub/monitora_vagas && ls -la src/services/ src/config/ 2>/dev/null
+ $ cd /path/to/monitora_vagas && ls -la src/services/ src/config/ 2>/dev/null
     └ 15 lines...
 Perfect! Now let me check what actual code changes were made recently:
 ✓ Read src/services/logger.js:1-50
@@ -43,7 +43,7 @@ Perfect! Now let me check what actual code changes were made recently:
 ✓ Read src/config/constants.js:1-50
    └ 50 lines read
 ✓ Get recent commits since Dec 20
- $ cd /home/mpb/Documents/GitHub/monitora_vagas && git log --oneline --since="2024-12-20" --all |
+ $ cd /path/to/monitora_vagas && git log --oneline --since="2024-12-20" --all |
   head -20
     └ 21 lines...
 Based on my analysis, I can now provide comprehensive documentation update recommendations. The recent changes show:

@@ -75,7 +75,7 @@ The fixed header remains visible at the top of the viewport during scrolling, co
 **Structure:**
 
 ```text
-navbar (Bootstrap 5.3.3)
+navbar (Bootstrap 5.3.8)
 ├── navbar-brand (Logo + App Name)
 ├── navbar-toggler (Mobile menu toggle)
 └── navbar-collapse
@@ -275,7 +275,7 @@ page-wrapper (bg-color-1 p-t-395 p-b-120)
 ### 5.1 Script Loading Order (Lines 164-189)
 
 **Vendor Libraries:**
-1. Bootstrap 5.3.3 Bundle (Line 165) - Includes Popper
+1. Bootstrap 5.3.8 Bundle (Line 165) - Includes Popper
 2. jQuery (Line 168)
 3. Select2 (Line 170)
 4. jQuery Validate (Line 171)
@@ -378,7 +378,7 @@ The application implements three distinct states:
 ## 9. Styling Architecture
 
 ### 9.1 CSS Load Order
-1. **Bootstrap 5.3.3**: Base framework
+1. **Bootstrap 5.3.8**: Base framework
 2. **Vendor CSS**: Third-party components
 3. **main.css**: Global application styles
 4. **index-page.css**: Page-specific styles
@@ -456,7 +456,7 @@ The application implements three distinct states:
 ### 12.1 Supported Features
 - ES6 modules (importmap)
 - HTML5 input types (date)
-- Bootstrap 5.3.3 requirements
+- Bootstrap 5.3.8 requirements
 - Modern CSS (flexbox, grid)
 
 ### 12.2 Minimum Requirements

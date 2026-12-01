@@ -78,7 +78,7 @@ UPDATE the services and config sections:
 
 This is **Monitora Vagas** - a hotel vacancy monitoring web application with real-time API integration.
 
-- **Framework**: Vanilla JavaScript (ES6 modules) + Bootstrap 5.3.3
+- **Framework**: Vanilla JavaScript (ES6 modules) + Bootstrap 5.3.8
 - **Architecture**: Modular with state management patterns
 - **Key Feature**: Search lifecycle state management (FR-008A)
 

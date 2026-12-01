@@ -23,7 +23,7 @@ Welcome to the Monitora Vagas API documentation. This folder contains comprehens
 - Troubleshooting and testing
 
 **[API_INTEGRATION_UPDATE.md](./API_INTEGRATION_UPDATE.md)**
-- Latest integration changes (v1.2.1)
+- Latest integration changes (v1.4.1)
 - Migration from old to new API structure
 - Validation checklist
 - Expected behavior examples

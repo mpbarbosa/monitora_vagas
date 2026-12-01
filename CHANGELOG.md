@@ -43,6 +43,31 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2025-12-27
+
+### Changed
+
+- **Folder Structure Simplification**: Merged `public/` folder into `src/`
+  - All files now in single `src/` directory
+  - Removed deprecated `public/` folder
+  - Updated all path references in HTML, tests, and documentation
+  - Updated `vite.config.js` to use `src` as root
+  - Updated `package.json` scripts to serve from `src`
+  - Simplified project structure for easier maintenance
+
+### Documentation
+
+- Updated README.md with new folder structure
+- Updated `.github/copilot-instructions.md` with unified structure
+- Updated all documentation references from `public/` to `src/`
+- Marked CSS symlink script as deprecated
+
+### Testing
+
+- Updated all test files to reference `src/index.html`
+- Updated `run-tests.sh` to serve from `src/`
+- Updated `run-production-tests.sh` with new production URL
+
 ## [2.2.0] - 2024-12-22
 
 ### Added

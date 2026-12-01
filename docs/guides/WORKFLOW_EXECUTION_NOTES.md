@@ -26,7 +26,7 @@
 ### Changes Made in This Session:
 
 **File: src/index.html**
-- Updated API response handling to match v1.2.1 format
+- Updated API response handling to match v1.4.1 format
 - Changed `result.data.availability.hasVacancies` → `result.data.result.hasAvailability`
 - Added vacancy count display with safe navigation operator
 - Updated user-facing alert message to show summary and count

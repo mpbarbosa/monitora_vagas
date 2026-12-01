@@ -1,8 +1,8 @@
-# Bootstrap 5.3.3 Integration
+# Bootstrap 5.3.8 Integration
 
 ## Overview
 
-The project now uses **Bootstrap 5.3.3** (latest stable version as of December 2024) for enhanced UI components, responsive utilities, and modern design patterns.
+The project now uses **Bootstrap 5.3.8** (latest stable version as of December 2024) for enhanced UI components, responsive utilities, and modern design patterns.
 
 ---
 
@@ -14,7 +14,7 @@ npm install bootstrap@5.3.3 --save
 ```
 
 ### Via CDN (Currently Used)
-The project loads Bootstrap 5.3.3 from jsDelivr CDN for optimal performance and caching.
+The project loads Bootstrap 5.3.8 from jsDelivr CDN for optimal performance and caching.
 
 **CSS:**
 ```html
@@ -78,7 +78,7 @@ The project loads Bootstrap 5.3.3 from jsDelivr CDN for optimal performance and 
 The CSS/JS files load in this specific order:
 
 ```
-1. Bootstrap 5.3.3 CSS (CDN)
+1. Bootstrap 5.3.8 CSS (CDN)
 2. Icon fonts (Material Design, Font Awesome)
 3. Google Fonts (Roboto)
 4. Vendor CSS (Select2, Datepicker)
@@ -242,7 +242,7 @@ Our custom styles in `main.css` and `index-page.css` are preserved:
 
 ### What Changed
 
-- **Added**: Bootstrap 5.3.3 CSS and JS via CDN
+- **Added**: Bootstrap 5.3.8 CSS and JS via CDN
 - **Removed**: Old bootstrap-wizard placeholders (35 bytes each)
 - **Updated**: package.json with bootstrap dependency
 - **Maintained**: All existing custom styles and functionality
@@ -285,7 +285,7 @@ npm run test:e2e
 
 ### Browser Compatibility
 
-Bootstrap 5.3.3 supports:
+Bootstrap 5.3.8 supports:
 - ✅ Chrome 90+
 - ✅ Firefox 88+
 - ✅ Safari 14+

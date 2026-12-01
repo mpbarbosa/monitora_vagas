@@ -142,7 +142,7 @@ CSS, templates, and visual design documentation.
 
 **Files:** 11 documents
 - [GUEST_BUTTONS_COMPLETE_GUIDE.md](./styling/GUEST_BUTTONS_COMPLETE_GUIDE.md) - Complete guest buttons implementation ⭐ 🆕
-- [BOOTSTRAP_INTEGRATION.md](./styling/BOOTSTRAP_INTEGRATION.md) - Bootstrap 5.3.3 integration
+- [BOOTSTRAP_INTEGRATION.md](./styling/BOOTSTRAP_INTEGRATION.md) - Bootstrap 5.3.8 integration
 - [BOOTSTRAP_UPGRADE_SUMMARY.md](./styling/BOOTSTRAP_UPGRADE_SUMMARY.md) - Bootstrap upgrade summary
 - [COLORLIB_TEMPLATE_APPLICATION.md](./styling/COLORLIB_TEMPLATE_APPLICATION.md) - Template integration
 - [CSS_FOLDERS_COMPARISON.md](./styling/CSS_FOLDERS_COMPARISON.md) - CSS structure analysis

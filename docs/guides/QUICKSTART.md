@@ -8,7 +8,7 @@
 ### Using npm (Recommended) ⭐
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 npm start
 ```
 
@@ -17,7 +17,7 @@ Then open in your browser: **http://localhost:8080/public/index.html**
 ### Using Python Directly
 
 ```bash
-cd /home/mpb/Documents/GitHub/monitora_vagas
+cd /path/to/monitora_vagas
 python3 -m http.server 8080
 ```
 

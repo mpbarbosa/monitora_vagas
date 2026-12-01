@@ -289,7 +289,7 @@ dashboard.metrics.documentationHealth = {
 [Guide](../guides/SETUP.md)
 
 <!-- ❌ Bad - hard-coded absolute path -->
-[Guide](/home/user/project/docs/guides/SETUP.md)
+[Guide](/absolute/path/to/docs/guides/SETUP.md)
 ```
 
 ### 3. Consistent Anchor Formats

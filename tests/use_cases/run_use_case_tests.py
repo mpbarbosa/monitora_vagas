@@ -126,7 +126,7 @@ def main():
     if args.env in ['production', 'both']:
         environments.append({
             'name': 'Production',
-            'vars': {'TEST_BASE_URL': 'https://www.mpbarbosa.com/public/index.html'}
+            'vars': {'TEST_BASE_URL': 'https://www.mpbarbosa.com/src/index.html'}
         })
     
     # Get script directory

@@ -64,7 +64,7 @@ class ComprehensiveUseCaseTests(unittest.TestCase):
         cls.driver.implicitly_wait(10)
         cls.wait = WebDriverWait(cls.driver, 30)
         
-        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/public/index.html')
+        cls.base_url = os.getenv('TEST_BASE_URL', 'http://localhost:8080/src/index.html')
         
         print(f"\n{Fore.CYAN}{Style.BRIGHT}{'='*80}")
         print(f"{Fore.CYAN}{Style.BRIGHT}COMPREHENSIVE USE CASE TEST SUITE")
@@ -329,7 +329,7 @@ class UseCaseTestRunner:
     @staticmethod
     def run_local():
         """Run tests in local environment"""
-        os.environ['TEST_BASE_URL'] = 'http://localhost:8080/public/index.html'
+        os.environ['TEST_BASE_URL'] = 'http://localhost:8080/src/index.html'
         suite = unittest.TestLoader().loadTestsFromTestCase(ComprehensiveUseCaseTests)
         runner = unittest.TextTestRunner(verbosity=2)
         return runner.run(suite)
@@ -337,7 +337,7 @@ class UseCaseTestRunner:
     @staticmethod
     def run_production():
         """Run tests in production environment"""
-        os.environ['TEST_BASE_URL'] = 'https://www.mpbarbosa.com/public/index.html'
+        os.environ['TEST_BASE_URL'] = 'https://www.mpbarbosa.com/src/index.html'
         suite = unittest.TestLoader().loadTestsFromTestCase(ComprehensiveUseCaseTests)
         runner = unittest.TextTestRunner(verbosity=2)
         return runner.run(suite)
